@@ -3,4 +3,14 @@
 오픈소스 Zxing 라이브러리를 이용한 QR코드 제작
 
 
+## 사용한 오픈소스
+
+https://github.com/zxing/zxing
+
+활용 언어
+
+JAVA
+
+## 목표
+
 
