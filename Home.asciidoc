@@ -12,5 +12,5 @@ https://github.com/zxing/zxing
 JAVA
 
 ## 목표
-
+QR코드 생성기 제작
 
